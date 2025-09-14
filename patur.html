@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <link rel="stylesheet" href="Meong.css">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav.navbar {
+      background: #4a63e7;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    nav.navbar a {
+      color: #fff;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+
+    nav.navbar a.tombol {
+      background: #ff69b4;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+
+    .Formulir {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .Formulir h1 {
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .Formulir input, .Formulir button {
+      width: 100%;
+      margin: 8px 0;
+      padding: 10px;
+      font-size: 15px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .Formulir button {
+      background: #4a63e7;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+    }
+
+    #gatau {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fdf7fb;
+      border-left: 6px solid #ff69b4;
+      padding: 20px 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      color: #333;
+      display: none;
+    }
+
+    #gatau h2 {
+      margin-top: 0;
+      color: #4a63e7;
+      font-size: 20px;
+      border-bottom: 2px solid #ffd6e8;
+      padding-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Biodata</a>
+    <div class="navbar-nav">
+      <a href="Home.html">Home</a>
+      <a href="Tentang Kami.html">Tentang Kami</a>
+      <a class="tombol" href="Layanan.html">Layanan</a>
+      <a href="Kontak.html">Kontak</a>
+      <a href="Raisya.html">Biodata</a>
+    </div>
+  </nav>
+     <script src="script2.js">
+  </script>
+  <!-- Formulir -->
+  <div class="Formulir">
+    <h1>Kehidupan Sehari-hari</h1>
+
+    <form id="FormSaya">
+      <input type="text" id="biawak" placeholder="Nama Pelaku 1" required>
+      <input type="text" id="wow" placeholder="Nama Pelaku 2" required>
+      <input type="text" id="wew" placeholder="Kegiatan/Tempat" required>
+      <input type="text" id="kaca" placeholder="Sesuatu di kamar (contoh: jendela)" required>
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+
+  <!-- Hasil Output -->
+  <div id="gatau"></div>
+
+  <script src="script.js">
+  </script>
+</body>
+</html>
